@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: spring-ai-function-calling
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.7
+
+server:
+  port: 8083
+
+# Logging
+logging:
+  level:
+    org.springframework.ai: DEBUG

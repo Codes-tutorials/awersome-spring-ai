@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: spring-ai-rag
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.3
+      embedding:
+        options:
+          model: text-embedding-3-small
+  datasource:
+    url: jdbc:postgresql://localhost:5432/vectordb
+    username: postgres
+    password: postgres
+  ai.vectorstore:
+    pgvector:
+      initialize-schema: true
+      dimensions: 1536
+
+server:
+  port: 8082
+
+# Logging
+logging:
+  level:
+    org.springframework.ai: DEBUG

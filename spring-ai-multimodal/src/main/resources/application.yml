@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: spring-ai-multimodal
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o
+          temperature: 0.5
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+server:
+  port: 8086
+
+# Logging
+logging:
+  level:
+    org.springframework.ai: DEBUG

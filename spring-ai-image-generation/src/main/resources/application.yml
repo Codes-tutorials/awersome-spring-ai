@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: spring-ai-image-generation
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      image:
+        options:
+          model: dall-e-3
+          quality: standard
+          size: 1024x1024
+          style: vivid
+
+server:
+  port: 8084
+
+# Logging
+logging:
+  level:
+    org.springframework.ai: DEBUG
